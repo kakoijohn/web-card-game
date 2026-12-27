@@ -14,7 +14,7 @@ const collisionResult = collisionSystem.createResult();
 process.stdin.resume();
 process.stdin.setEncoding('utf8');
 
-var PORT = process.env.PORT || 5001;
+var PORT = process.env.PORT || 5000;
 app.set('port', PORT);
 app.use('/static', express.static(__dirname + '/static'));
 app.use(express.static('public'));
